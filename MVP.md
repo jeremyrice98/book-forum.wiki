@@ -1,0 +1,26 @@
+# Front-end MVP
+* Home Page
+* Login Page
+* Signup Page
+* Thread Page
+* CSS
+* Queries and Mutations:
+    * Create Thread
+    * Modify Thread Info
+    * Create Response
+    * Modify Response
+    * Login
+    * Create User
+* Web Manifest
+* Service Worker
+* JWT Authentication
+
+# Back-end MVP
+* resolvers and typeDefs
+    * Create Thread
+    * Modify Thread Info
+    * Create Response
+    * Modify Response
+    * Login
+    * Create User
+* JWT Authentication
