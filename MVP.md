@@ -5,22 +5,22 @@
 * Thread Page
 * CSS
 * Queries and Mutations:
-    * Create Thread
+    * ~~Create Thread~~
     * Modify Thread Info
-    * Create Response
+    * ~~Create Response~~
     * Modify Response
-    * Login
-    * Create User
+    * ~~Login~~
+    * ~~Create User~~
 * Web Manifest
 * Service Worker
 * JWT Authentication
 
 # Back-end MVP
 * resolvers and typeDefs
-    * Create Thread
+    * ~~Create Thread~~
     * Modify Thread Info
-    * Create Response
-    * Modify Response
-    * Login
-    * Create User
+    * ~~Create Post~~
+    * Modify Post
+    * ~~Login~~
+    * ~~Create User~~
 * JWT Authentication
