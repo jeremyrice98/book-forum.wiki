@@ -5,7 +5,7 @@
 * Signup Page
 * Thread Selection Page (Book) -- Flora
 * Thread Page -- Flora
-* CSS
+* CSS -- Graham
 * Queries and Mutations:
     * ~~Create Thread~~
     * Modify Thread Info
