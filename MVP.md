@@ -2,8 +2,8 @@
 * Navbar -- Zachary
 * Search -- Zachary
 * Home Page -- Jeremy
-* Login Page
-* Signup Page
+* Login Page -- Chris
+* Signup Page -- Chris
 * Thread Selection Page (Book) -- Flora
 * Thread Page -- Flora
 * CSS -- Graham
@@ -14,8 +14,9 @@
     * Modify Response
     * ~~Login~~
     * ~~Create User~~
-* Web Manifest
-* Service Worker
+* Web Manifest -- NO ONE ASSIGNED
+* Service Worker -- NO ONE ASSIGNED
+* Offline Capability -- NO ONE ASSIGNED
 * ~~JWT Authentication~~
 
 # Back-end MVP
