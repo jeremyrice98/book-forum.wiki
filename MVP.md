@@ -4,7 +4,7 @@
 * Login Page
 * Signup Page
 * Thread Selection Page (Book) -- Flora
-* Thread Page
+* Thread Page -- Flora
 * CSS
 * Queries and Mutations:
     * ~~Create Thread~~
