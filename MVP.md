@@ -1,7 +1,8 @@
 # Front-end MVP
-* Home Page
+* Home Page -- Jeremy
 * Login Page
 * Signup Page
+* Thread Selection Page (Book) -- Flora
 * Thread Page
 * CSS
 * Queries and Mutations:
@@ -13,7 +14,7 @@
     * ~~Create User~~
 * Web Manifest
 * Service Worker
-* JWT Authentication
+* ~~JWT Authentication~~
 
 # Back-end MVP
 * resolvers and typeDefs
@@ -23,4 +24,4 @@
     * Modify Post
     * ~~Login~~
     * ~~Create User~~
-* JWT Authentication
+* ~~JWT Authentication~~
