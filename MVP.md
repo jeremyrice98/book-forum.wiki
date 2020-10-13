@@ -1,6 +1,6 @@
 # Front-end MVP
-* Navbar -- Zachary
-* Search -- Zachary
+* ~~Navbar -- Zachary~~
+* ~~Search -- Zachary~~
 * Home Page -- Jeremy
 * Login Page -- Chris
 * Signup Page -- Chris
