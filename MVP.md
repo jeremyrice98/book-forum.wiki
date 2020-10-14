@@ -14,9 +14,9 @@
     * Modify Response
     * ~~Login~~
     * ~~Create User~~
-* Web Manifest -- NO ONE ASSIGNED
-* Service Worker -- NO ONE ASSIGNED
-* Offline Capability -- NO ONE ASSIGNED
+* Web Manifest -- Zachary
+* ~~Service Worker~~
+* ~~Offline Capability~~
 * ~~JWT Authentication~~
 
 # Back-end MVP
