@@ -5,7 +5,7 @@
 * Login Page -- Chris
 * Signup Page -- Chris
 * Thread Selection Page (Book) -- Flora
-* Thread Page -- Flora
+* Single Thread Page -- Flora
 * CSS -- Graham
 * Queries and Mutations:
     * ~~Create Thread~~
@@ -14,7 +14,7 @@
     * Modify Response
     * ~~Login~~
     * ~~Create User~~
-* Web Manifest -- Zachary
+* Web Manifest
 * ~~Service Worker~~
 * ~~Offline Capability~~
 * ~~JWT Authentication~~
