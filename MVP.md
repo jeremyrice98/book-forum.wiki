@@ -1,9 +1,9 @@
 # Front-end MVP
 * ~~Navbar -- Zachary~~
 * ~~Search -- Zachary~~
-* Home Page -- Jeremy
-* Login Page -- Chris
-* Signup Page -- Chris
+* ~~Home Page -- Jeremy~~
+* ~~Login Page -- Chris~~
+* ~~Signup Page -- Chris~~
 * ~~Thread Selection Page (Book) -- Flora~~
 * ~~Single Thread Page -- Flora~~
 * CSS -- Graham
