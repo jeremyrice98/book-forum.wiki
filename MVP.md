@@ -4,8 +4,8 @@
 * Home Page -- Jeremy
 * Login Page -- Chris
 * Signup Page -- Chris
-* Thread Selection Page (Book) -- Flora
-* Single Thread Page -- Flora
+*  ~~Thread Selection Page (Book) -- Flora ~~
+*  ~~Single Thread Page -- Flora ~~
 * CSS -- Graham
 * Queries and Mutations:
     * ~~Create Thread~~
